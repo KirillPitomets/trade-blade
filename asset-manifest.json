@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/trade-blade/static/css/main.e4f5eca4.css",
+    "main.js": "/trade-blade/static/js/main.803a8c2e.js",
+    "static/media/logo.png": "/trade-blade/static/media/logo.67272c42f0b21f56db53.png",
+    "static/media/course.png": "/trade-blade/static/media/course.1fd6b7f67cfa8f456e6f.png",
+    "index.html": "/trade-blade/index.html",
+    "main.e4f5eca4.css.map": "/trade-blade/static/css/main.e4f5eca4.css.map",
+    "main.803a8c2e.js.map": "/trade-blade/static/js/main.803a8c2e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e4f5eca4.css",
+    "static/js/main.803a8c2e.js"
+  ]
+}

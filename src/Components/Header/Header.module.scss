@@ -1,0 +1,120 @@
+@import "../../styles/variables.scss";
+
+.header {
+  width: 100%;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+
+  background-color: $background-color-dark;
+
+
+  &_active {
+    background-color: $primary-color;
+  }
+}
+
+.burger {
+  @media (max-width: 1120px) {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (max-width: 1120px) {
+      width: 100%;
+      height: 100vh;
+
+      position: absolute;
+      top: 100%;
+      right: 0;
+
+      display: none;
+      flex-direction: column;
+      justify-content: start;
+      align-items: start;
+
+      gap: 2rem;
+      background-color: $primary-color;
+
+      padding: 2rem;
+
+      &_active {
+        display: flex;
+      }
+    }
+  }
+
+  &__logo {
+    @media (max-width: 1120px) {
+      display: none;
+    }
+    &_active {
+      @media (min-width: 1120px) {
+        display: none;
+      }
+    }
+  }
+
+  &__button {
+    display: none;
+    width: 24px;
+    height: 16px;
+    background-color: transparent;
+
+    border: 0;
+    outline: 0;
+
+    position: relative;
+
+    & span {
+      display: block;
+
+      width: 100%;
+      height: 2px;
+
+      background-color: $background-color-light;
+      &::after,
+      &::before {
+        content: "";
+
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+        height: 2px;
+
+        background-color: $background-color-light;
+      }
+
+      &::after {
+        top: 0;
+        bottom: unset;
+      }
+      &::before {
+        top: unset;
+        bottom: 0;
+      }
+    }
+
+    @media (max-width: 1120px) {
+      display: block;
+    }
+  }
+}
+
+.navbar {
+    @media (max-width: 1120px) {
+      display: none;
+    }
+}

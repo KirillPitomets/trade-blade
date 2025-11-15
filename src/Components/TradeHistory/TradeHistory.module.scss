@@ -1,0 +1,40 @@
+@import "../../styles/variables";
+
+.wrapper {
+  padding: 6rem 0 7.375rem 0;
+  background: $background-color-dark;
+}
+
+.title {
+  margin-bottom: 4.5rem;
+  &__title {
+    font-size: 2.25rem;
+    font-weight: 600;
+    color: $dark-theme-font-color;
+    text-transform: uppercase;
+  }
+
+  &__sub {
+    font-size: 0.875rem;
+    color: $online-color;
+    &::before {
+      content: "• ";
+    }
+  }
+}
+
+.swiper {
+  padding-bottom: 1.5rem;
+}
+
+.scrollbar {
+  height: 6px;
+  background-color: $scroll-bar-background-color;
+  border-radius: 6px;
+
+  div {
+    background-color: $scroll-bar-drag-color;
+    border-radius: 4px;
+  }
+}
+

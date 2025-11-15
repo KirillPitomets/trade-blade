@@ -1,0 +1,71 @@
+@import "../../styles/variables.scss";
+
+.about {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+
+  padding: 3.5rem 0 6rem 0;
+
+  @media (max-width: 720px) {
+    position: relative;
+    padding-bottom: 10rem;
+  }
+}
+
+.content {
+  width: 100%;
+  max-width: 430px;
+
+  @media (max-width: 720px) {
+    max-width: unset;
+  }
+
+}
+
+.title {
+  margin-bottom: 2.5rem;
+}
+
+.paragraph {
+  &:not(:last-child) {
+    margin-bottom: 1.2rem;
+  }
+}
+
+.form {
+  width: 100%;
+  max-width: 630px;
+
+  padding: 2rem 4rem;
+  border-radius: 4px;
+  
+  background-color: $primary-color;
+
+  @media (max-width: 720px) {
+    position: absolute;
+    top: 70%;
+    right: calc(50% - 315px);;
+  }
+  
+  @media (max-width: 620px) {
+    width: 100%;
+    position: absolute;
+    top: 70%;
+    left: 0;
+  }
+  
+
+  &__title {
+    width: 100%;
+    font-size: 1.75rem;
+    color: $dark-theme-font-color;
+    text-align: center;
+    margin-bottom: 2rem;
+
+      
+  @media (max-width: 620px) {
+    font-size: 1.4rem;
+  }
+  }
+}

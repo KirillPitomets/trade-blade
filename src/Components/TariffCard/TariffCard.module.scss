@@ -1,0 +1,116 @@
+@import "../../styles/variables.scss";
+
+.card {
+  width: 100%;
+  max-width: 413px;
+  padding: 1.5rem;
+  border-radius: 4px;
+  border: 1px solid $primary-color;
+  color: $dark-theme-font-color;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  &__title {
+    font-size: 2rem;
+    text-transform: uppercase;
+
+    font-weight: 500;
+  }
+
+  &_vip {
+    background-color: $primary-color;
+  }
+}
+
+.list {
+  margin-top: 3.5rem;
+
+  &__item {
+    border-bottom: dotted 1px $dark-theme-font-color;
+    padding: 0.5rem 0;
+    display: flex;
+    gap: 0.6rem;
+  }
+
+  &__text {
+    &::first-letter {
+      text-transform: uppercase;
+    }
+  }
+}
+
+.button {
+  width: 100%;
+  margin-top: 1.75rem;
+}
+
+.footer__wrapper {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 2.5rem;
+}
+.price {
+  font-size: 2.1rem;
+  font-weight: 500;
+  display: flex;
+}
+
+.discount {
+  font-size: 1.2rem;
+  color: $discount-color;
+}
+
+.menu {
+  &__button {
+    position: relative;
+    background: rgba($background-color-light, 0.2);
+    border: unset;
+    padding: 0.5rem 2rem 0.5rem 0.5rem;
+
+    border-radius: 4px;
+
+    color: $dark-theme-font-color;
+
+    &::after,
+    &::before {
+      content: "";
+      width: 10px;
+      height: 2px;
+
+      border-radius: 4px;
+
+      position: absolute;
+      top: 50%;
+      right: 0;
+      bottom: 0;
+
+      background: $background-color-light;
+    }
+
+    &::after {
+      right: 14px;
+      transform: rotate(45deg);
+    }
+    &::before {
+      right: 8px;
+      transform: rotate(-45deg);
+    }
+  }
+
+  &__item {
+    background: $background-color-dark;
+    padding: 0.2rem 1rem;
+    color: $dark-theme-font-color;
+    
+    cursor: pointer;
+    
+    &:hover {
+      
+      background: $light-theme-secondary-font-color;
+      color: $light-theme-font-color;
+    }
+  }
+}

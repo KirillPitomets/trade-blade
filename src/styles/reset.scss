@@ -1,0 +1,31 @@
+/* Universal reset for margin and padding, and box-sizing */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Remove default list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Remove text decoration from links and set default color */
+a {
+  text-decoration: none;
+  color: inherit; /* Inherits color from parent, or set a specific color */
+}
+
+/* Improve form element consistency */
+button, input, select, textarea {
+  font-family: inherit; /* Inherit font from parent */
+  font-size: inherit; /* Inherit font size from parent */
+  line-height: inherit; /* Inherit line height from parent */
+}
+
+/* Remove default border from images */
+img {
+  border-style: none;
+}

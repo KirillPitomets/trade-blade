@@ -1,0 +1,28 @@
+@import "reset";
+@import "fonts";
+@import "variables";
+
+html,
+body {
+  font-size: 16px;
+
+
+  @media (max-width: 1120px) {
+    font-size: 14px;
+  }
+
+
+}
+
+body {
+  font-family: $font-family-plex;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  background-color: #ffffff;
+
+  font-weight: 400;
+  color: $light-theme-font-color;
+}
+

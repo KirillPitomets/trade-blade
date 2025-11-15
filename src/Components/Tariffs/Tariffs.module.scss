@@ -1,0 +1,64 @@
+@import "../../styles/variables.scss";
+
+.section {
+  background-color: $background-color-dark;
+  padding: 6rem 0;
+
+  @media (max-width: 720px) {
+    padding-top: 8rem;
+  }
+}
+
+.buttons {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+
+  padding: 4px;
+  border-radius: 4px;
+
+  background: rgba($primary-color, 0.5);
+
+  @media (max-width: 720px) {
+    display: flex;
+  }
+}
+
+.button {
+  padding: 0.5rem 2rem;
+  text-transform: uppercase;
+
+  border: unset;
+  box-shadow: unset;
+
+  @media (max-width: 720px) {
+    width: 100%;
+  }
+}
+
+.non-active {
+  background-color: unset;
+
+  .button__text {
+    color: $light-theme-secondary-font-color;
+  }
+}
+
+.title {
+  margin-bottom: 2.5rem;
+}
+
+.cards {
+  width: 100%;
+  display: flex;
+
+  margin-top: 2.75rem;
+  justify-content: center;
+
+  gap: 1rem;
+
+  @media (max-width: 720px) {
+    flex-wrap: wrap;
+  }
+}

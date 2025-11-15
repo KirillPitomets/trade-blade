@@ -1,0 +1,56 @@
+@import "../../styles/variables.scss";
+
+.button {
+  padding: 0.687rem 1.5rem;
+  border-radius: 3px;
+  border: 1px solid $border-color;
+
+  background-color: $button-dark-color;
+
+  box-shadow: 0 0 10px $button-box-shadow-color;
+
+  transition: all .3s ease;
+  
+  &:hover {
+    background-color: $button-primary-color;
+    .button__text {
+      color: $button-light-theme-font-color;
+    }
+  }
+
+  &_primary {
+    background-color: $button-primary-color;
+    .button__text {
+      color: $button-light-theme-font-color;
+    }
+
+    &:hover {
+      background-color: $button-dark-color;
+      .button__text {
+        color: $button-dark-theme-font-color;
+      }
+      .subtext {
+        color: $button-dark-theme-font-color;
+
+      }
+    }
+  }
+
+  &__text {
+    font-family: $font-family-plex;
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: $dark-theme-font-color;
+    text-transform: uppercase;
+  }
+
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.subtext {
+  display: block;
+  font-size: .75rem;
+  color: rgba($light-theme-font-color, .5);
+}

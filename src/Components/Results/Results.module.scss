@@ -1,0 +1,39 @@
+@import "../../styles/variables.scss";
+
+.numbers {
+  padding: 3.5rem 0;
+}
+
+.content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.sub-text {
+  font-family: $font-family-plex;
+  font-size: 0.875rem;
+  margin-top: 0.2rem;
+  opacity: 0.5;
+}
+
+.item {
+  @media (max-width: 720px) {
+    width: 100%;
+  }
+  &__title {
+    font-family: $font-family-plex;
+    font-size: 0.875rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+  }
+
+  &__number {
+    font-family: $font-family-plex;
+    font-size: 3.75rem;
+    font-weight: 500;
+
+    color: $dark-theme-secondary-font-color;
+  }
+}

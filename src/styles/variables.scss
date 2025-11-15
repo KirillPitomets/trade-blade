@@ -1,0 +1,37 @@
+$font-family-plex: "IBM Plex Sans", sans-serif;
+$base-font-size: 16px;
+
+$primary-font-color: #ffffff;
+$secondary-font-color: #000000;
+
+$dark-theme-font-color: $primary-font-color;
+$dark-theme-secondary-font-color: #6a54ff;
+$light-theme-font-color: $secondary-font-color;
+$light-theme-secondary-font-color: #57e1ff;
+
+$light-green: #35ff9e;
+$primary-color: #6a54ff;
+$secondary-color: #57e1ff;
+$dark-secondary-color: rgba($secondary-color, 0.5);
+
+$background-color-light: #ffffff;
+$background-color-dark: #030718;
+
+$border-color: $secondary-color;
+$button-primary-color: $secondary-color;
+$button-dark-color: $dark-secondary-color;
+
+$button-light-theme-font-color: #030718;
+$button-dark-theme-font-color: $secondary-color;
+$button-box-shadow-color: $secondary-color;
+
+
+$input-background-color: #201A4F;
+$input-light-background-color: #4A3BB3;
+
+
+$scroll-bar-background-color: #434F70;
+$scroll-bar-drag-color: #6073A1;
+
+$online-color: $light-green;
+$discount-color: $light-green;

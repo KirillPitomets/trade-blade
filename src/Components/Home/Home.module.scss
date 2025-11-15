@@ -1,0 +1,71 @@
+@import "../../styles/variables.scss";
+
+.home {
+  width: 100%;
+  min-height: calc(100vh - 4rem);
+
+  background-color: $background-color-dark;
+
+  // 4rem (64px) is header height
+  padding-top: 4rem;
+
+  @media (max-width: 1120px) {
+    padding-top: unset;
+  }
+}
+
+.wrapper {
+  width: 100%;
+  min-height: calc(100vh - 4rem);
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+  @media (max-width: 1120px) {
+    flex-direction: column-reverse;
+    min-height: 90vh;
+
+    gap: 2rem;
+  }
+
+  &__item {
+    @media (max-width: 1120px) {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  }
+}
+
+.title {
+  font-size: 3.75rem;
+  font-weight: 700;
+  color: $dark-theme-font-color;
+  text-transform: uppercase;
+
+  @media (max-width: 720px) {
+    font-size: 2rem;
+  }
+}
+
+.info {
+  display: block;
+  width: 100%;
+  max-width: 565px;
+
+  font-size: 1rem;
+  font-weight: 400;
+  color: $dark-theme-font-color;
+  margin: 0.75rem 0 1.5rem 0;
+}
+
+.sub-text {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: $dark-theme-font-color;
+  opacity: 0.5;
+
+  margin-top: 0.75rem;
+}

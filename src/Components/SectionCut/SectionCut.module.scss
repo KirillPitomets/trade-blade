@@ -1,0 +1,16 @@
+.cut {
+  width: 100%;
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    top: -55px;
+    left: 0;
+    width: 40%;
+    min-height: 60px;
+    background-color: white;
+    z-index: 0;
+
+    clip-path: polygon(0 0, calc(100% - 60px) 0, 100% 100%, 0 100%);
+  }
+}

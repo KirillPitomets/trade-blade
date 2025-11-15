@@ -1,0 +1,99 @@
+@import "../../styles/variables.scss";
+
+.block {
+  width: 100%;
+  max-width: 300px;
+
+  padding: 1rem;
+  border-radius: 3px;
+
+  background-color: $primary-color;
+
+  position: relative;
+
+  &::after {
+    content: "";
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: -40px;
+    right: -45px;
+    transform: rotate(50deg);
+
+    background-color: $background-color-dark;
+  }
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.logo {
+  width: 7.6rem;
+  height: 10rem;
+  position: absolute;
+  top: calc(50% - 5rem);
+  right: 0;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: $dark-theme-font-color;
+  margin-bottom: 2px;
+
+  text-transform: uppercase;
+}
+
+.spot {
+  font-size: 0.875rem;
+  color: $dark-theme-font-color;
+  opacity: 0.5;
+  font-weight: 500;
+
+  &__time {
+    font-weight: 400;
+  }
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+
+  color: $dark-theme-font-color;
+  opacity: 0.5;
+}
+
+.profit-value {
+  font-size: 1.75rem;
+  font-weight: 500;
+  color: $light-green;
+
+  display: block;
+
+  &::after {
+    content: "↑";
+  }
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.target {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: $dark-theme-font-color;
+  opacity: 0.5;
+}
+
+.date {
+  font-size: 0.875rem;
+  color: $dark-theme-font-color;
+  opacity: 0.4;
+}

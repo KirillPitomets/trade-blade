@@ -1,6 +1,7 @@
 {
   "name": "trade-blade",
   "version": "0.1.0",
+  "homepage": "https://KirillPitomets.github.io/trade-blade",
   "private": true,
   "dependencies": {
     "@headlessui/react": "^2.2.9",
@@ -9,6 +10,7 @@
     "@testing-library/react": "^16.3.0",
     "@testing-library/user-event": "^13.5.0",
     "classnames": "^2.5.1",
+    "gh-pages": "^6.3.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-scripts": "5.0.1",
